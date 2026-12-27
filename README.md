@@ -43,6 +43,7 @@ This is historical data, so it shows a strong link rather than proof that latene
 | `outputs/delivery_analysis.xlsx` | Excel workbook with pivot tables, results and all order rows |
 | `outputs/*.csv`, `*.png` | Query results and charts |
 | `run_analysis.py` | Runs everything (about 30 seconds) |
+| `spark/delivery_spark.py` | PySpark version of the order table and four queries, checked against the SQL results |
 | `add_pivots.ps1` | Adds the pivot tables (needs Excel) |
 
 ## Run it
@@ -52,6 +53,16 @@ pip install -r requirements.txt
 python run_analysis.py
 powershell -ExecutionPolicy Bypass -File add_pivots.ps1
 ```
+
+## PySpark version
+`spark/delivery_spark.py` rebuilds the order table with DataFrames and window functions, then reruns queries 03, 06, 10 and 11 and compares every value with the SQL output. All four match.
+
+It needs Java 17 or later. After `python run_analysis.py`:
+```
+pip install pyspark==4.3.0
+python spark/delivery_spark.py
+```
+This runs on one machine. The data is small enough for SQLite, so the point is to show the same logic in Spark, not to gain speed.
 
 ## Data source
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), published by Olist on Kaggle. The raw files are not stored in this repository.
