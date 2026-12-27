@@ -4,6 +4,8 @@
 
 **Answer.** Only 6.8% of delivered orders are late, yet they receive **32.5% of all 1-2 star reviews**. In 70% of those late cases, the customer wrote the review while still waiting.
 
+**Dashboard:** [interactive Looker Studio (Data Studio) report](https://datastudio.google.com/reporting/2f18eb29-ee68-4526-8859-55d97bbb6968)
+
 ![Delay vs reviews](outputs/chart_delay_vs_review.png)
 
 ## Findings (96,470 delivered orders, 2016-2018)
