@@ -1,0 +1,9 @@
+check_name,n
+All orders,99441
+"Not delivered (cancelled, in transit...)",2963
+Marked delivered but no delivery date,8
+Delivered orders analysed,96470
+Analysed orders without a review,646
+Orders with more than one review,547
+Analysed orders with several sellers,1275
+Duplicate order rows in analysis table,0

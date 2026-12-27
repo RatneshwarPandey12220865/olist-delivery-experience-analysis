@@ -1,0 +1,4 @@
+cause,late_orders,pct_of_late,avg_days_late,avg_review
+"Seller on time, delay after handover",4719,72.2,10.9,2.27
+Seller handed over after ship-by date,1814,27.8,9.8,2.27
+Unknown,1,0.0,6.0,5.0

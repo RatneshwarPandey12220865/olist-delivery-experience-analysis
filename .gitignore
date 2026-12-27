@@ -1,0 +1,7 @@
+# Raw data: download from Kaggle (link in README)
+data/
+inbox/
+*.db
+*.log
+__pycache__/
+~$*
